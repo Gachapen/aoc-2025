@@ -1,7 +1,7 @@
 package grd
 
 import (
-	. "aoc-2024/vert"
+	. "aoc-2025/vert"
 	"bufio"
 	"errors"
 	"fmt"
